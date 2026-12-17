@@ -31,7 +31,7 @@ def fetch_public():
         "https://apis.data.go.kr/1051000/recruitment/list",
         params={"serviceKey": key, "resultType": "json", "numOfRows": 500,
                 "pageNo": 1, "ongoingYn": "Y"},
-        timeout=(30, 90)
+        timeout=(30, 90))
     rows = r.json().get("result", [])
     return [dict(
         org=x.get("instNm", ""), title=x.get("recrutPbancTtl", ""),
