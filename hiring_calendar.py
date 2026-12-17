@@ -28,7 +28,7 @@ def fetch_public():
         return []
     # ※ 엔드포인트/필드명은 data.go.kr 활용신청 후 '미리보기'로 한 번 확인하세요.
     r = requests.get(
-        "http://apis.data.go.kr/1051000/recruitment/list",
+        "https://apis.data.go.kr/1051000/recruitment/list",
         params={"serviceKey": key, "resultType": "json", "numOfRows": 500,
                 "pageNo": 1, "ongoingYn": "Y"},
         timeout=30)
